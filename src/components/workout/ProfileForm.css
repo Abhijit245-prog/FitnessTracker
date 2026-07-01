@@ -1,0 +1,123 @@
+.profile-form-card{
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:22px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+}
+
+.form-title{
+
+    text-align:center;
+
+    margin-bottom:35px;
+
+}
+
+.form-title h2{
+
+    color:#1e293b;
+
+    margin-bottom:10px;
+
+    font-size:32px;
+
+}
+
+.form-title p{
+
+    color:#64748b;
+
+    font-size:16px;
+
+}
+
+.profile-form-card label{
+
+    font-weight:600;
+
+    margin-bottom:8px;
+
+    color:#334155;
+
+}
+
+.profile-form-card input,
+
+.profile-form-card select{
+
+    height:50px;
+
+    border-radius:12px;
+
+    border:1px solid #dbe4ef;
+
+    transition:.3s;
+
+    font-size:15px;
+
+}
+
+.profile-form-card input:focus,
+
+.profile-form-card select:focus{
+
+    border-color:#2563eb;
+
+    box-shadow:0 0 0 3px rgba(37,99,235,.15);
+
+}
+
+.generate-btn{
+
+    width:100%;
+
+    margin-top:15px;
+
+    border:none;
+
+    border-radius:14px;
+
+    padding:16px;
+
+    background:linear-gradient(135deg,#2563eb,#1d4ed8);
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.generate-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 12px 30px rgba(37,99,235,.35);
+
+}
+
+@media(max-width:768px){
+
+.profile-form-card{
+
+padding:25px;
+
+}
+
+.form-title h2{
+
+font-size:26px;
+
+}
+
+}

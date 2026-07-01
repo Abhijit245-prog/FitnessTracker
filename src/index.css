@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+body{
+  margin:0;
+  font-family:Arial, Helvetica, sans-serif;
+}   
+
+body{
+
+    margin:0;
+
+    background:#f5f7fb;
+
+    color:#222;
+
+    transition:.3s;
+
+    font-family:Arial, Helvetica, sans-serif;
+
+}
+
+body.dark{
+
+    background:#0f172a;
+
+    color:white;
+
+}
+
+body.dark .card{
+
+    background:#1e293b;
+
+    color:white;
+
+}
+
+body.dark .box{
+
+    background:#1e293b;
+
+    color:white;
+
+}
+
+body.dark input,
+
+body.dark select,
+
+body.dark textarea{
+
+    background:#334155;
+
+    color:white;
+
+    border:1px solid #475569;
+
+}
+
+body.dark table{
+
+    color:white;
+
+}
+
+body.dark .navbar{
+
+    background:#111827;
+
+}
+
+body.dark .sidebar{
+
+    background:#111827;
+
+}
+
+body.dark .summary-card{
+
+    background:#1e293b;
+
+}
+
+body.dark .profile-card{
+
+    background:#1e293b;
+
+}
+
+body.dark button{
+
+    transition:.3s;
+
+}

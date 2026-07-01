@@ -1,0 +1,113 @@
+.workout-page{
+
+    padding:25px;
+
+}
+
+.workout-banner{
+
+    background:linear-gradient(135deg,#2563eb,#1d4ed8);
+
+    color:white;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    margin-bottom:30px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.12);
+
+}
+
+.workout-banner h1{
+
+    margin:0;
+
+    font-size:34px;
+
+    font-weight:700;
+
+}
+
+.workout-banner p{
+
+    margin-top:12px;
+
+    opacity:.95;
+
+    font-size:17px;
+
+}
+
+.workout-grid{
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr;
+
+    gap:25px;
+
+    margin-bottom:30px;
+
+}
+
+.summary-card{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:30px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+.summary-card h3{
+
+    margin-bottom:25px;
+
+}
+
+.summary-item{
+
+    text-align:center;
+
+}
+
+.summary-item h2{
+
+    font-size:45px;
+
+    color:#2563eb;
+
+    margin-bottom:5px;
+
+}
+
+.summary-item span{
+
+    color:#64748b;
+
+}
+
+.summary-card p{
+
+    color:#64748b;
+
+    margin-top:20px;
+
+    line-height:1.6;
+
+}
+
+@media(max-width:900px){
+
+.workout-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
